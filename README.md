@@ -1,3 +1,5 @@
+# [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support-yellow?logo=buy-me-a-coffee)](https://buymeacoffee.com/succinctrecords)
+
 # Music Storage Manager for MP3 Players and SD Cards
 
 This Python script provides a powerful command-line interface (CLI) to manage and synchronize a large music library across multiple storage devices, specifically designed for a primary MP3 player with limited internal storage and multiple larger-capacity SD cards.
